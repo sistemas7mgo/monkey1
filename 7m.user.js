@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WispHub - Acceso automático a ONU
 // @namespace    https://raw.githubusercontent.com/sistemas7mgo/monkey1/main/
-// @version      2.6.1
+// @version      2.6.2
 // @description  Acceso a ONU y pestaña Advanced: máximo dos intentos por equipo y pestaña; excluye Instalaciones
 // @match        https://*.wisphub.app/*
 // @match        https://*.wisphub.net/*
